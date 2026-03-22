@@ -1,0 +1,13 @@
+POST http://localhost:3000/shopping
+Content-Type: application/json
+
+{
+  "id": 1,
+  "nome": "Dom Casmurro",
+  "autor": "Machado de Assis",
+  "preco": 39.9
+}
+
+###
+
+GET http://localhost:3000/shopping
